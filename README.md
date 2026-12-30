@@ -1,6 +1,6 @@
 # Elysian Orchards — Static Storefront
 
-A responsive, static product catalogue and WhatsApp-led ordering website built from the supplied Shopify design references and Word documents. It is designed to deploy to **Cloudflare Pages from a GitHub repository**.
+A responsive, static product catalogue and WhatsApp-led ordering website built from the supplied Shopify design references and Word documents. It is designed to deploy to **Cloudflare Pages from a GitHub repository**..
 
 ## What this version does
 
